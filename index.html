@@ -6,14 +6,14 @@
   <meta name="description" content="Hao Shen — Ph.D. student at AMSS, UCAS. Research in formal mathematics, automated theorem proving, and AI for mathematics." />
   <meta name="theme-color" content="#fdfbf8" />
   <title>Hao Shen</title>
-  <link rel="icon" href="assets/rosette.svg" type="image/svg+xml" />
+  <link rel="icon" href="data:," />
   <script>
     try {
       if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch {}
   </script>
-  <link rel="stylesheet" href="styles.css" />
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <!-- The previous homepage background was adapted from AuroraBackground.tsx by
@@ -57,7 +57,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="container masthead-inner">
-      <a class="site-title" href="#about"><img src="assets/rosette.svg" alt="" width="40" height="40" />Hao Shen</a>
+      <a class="site-title" href="#about">Hao Shen</a>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#about" aria-current="location">About</a>
         <a href="#news">News</a>
@@ -79,8 +79,11 @@
     </div>
   </header>
 
-  <main id="main" class="container">
-    <section id="about" class="intro" aria-labelledby="name">
+  <div id="about" class="container page-layout">
+    <aside class="profile" aria-labelledby="name">
+      <div class="photo">
+        <img src="WechatIMG166.jpg" alt="Hao Shen in graduation robes" width="1080" height="1620" fetchpriority="high" />
+      </div>
       <div class="identity">
         <h1 id="name">Hao Shen</h1>
         <p class="role">Ph.D. Student in Applied Mathematics</p>
@@ -89,219 +92,202 @@
           <span><svg class="icon" aria-hidden="true"><use href="#map-pin"/></svg>Beijing, China</span>
         </p>
       </div>
-      <div class="portrait">
-        <svg class="geometry" aria-hidden="true" viewBox="-224 -224 448 448">
-          <g id="curves"></g>
-          <g class="orbits">
-            <circle r="176" stroke-dasharray="2 5"/>
-            <ellipse rx="250" ry="122" transform="rotate(-31)"/>
-            <ellipse rx="226" ry="132" transform="rotate(44)"/>
-          </g>
-          <g class="points">
-            <circle cx="-126" cy="-123" r="4"/>
-            <circle cx="154.2" cy="-163.8" r="5.2"/>
-            <circle cx="196" cy="-17.1" r="3"/>
-            <circle cx="127" cy="122" r="4"/>
-            <circle cx="-214.3" cy="128.8" r="5"/>
-          </g>
-        </svg>
-        <div class="photo">
-          <img src="WechatIMG166.jpg" alt="Hao Shen in graduation robes" width="1080" height="1620" fetchpriority="high" />
-        </div>
-      </div>
-      <div class="bio">
-        <p>I study at the <a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science</a>, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences. My advisor is Prof.&nbsp;<a href="http://www.mmrc.iss.ac.cn/~lzhi/" target="_blank" rel="noopener noreferrer">Lihong&nbsp;Zhi</a>.</p>
-        <p>My research combines <strong>formal mathematics</strong>, <strong>symbolic computation</strong>, and <strong>artificial intelligence</strong>. I build tools that use large language models and formal methods to automate and verify mathematical reasoning.</p>
-      </div>
       <div class="contact">
         <a class="email" href="mailto:shenhao24@amss.ac.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>shenhao24@amss.ac.cn</a>
         <div class="profiles">
-          <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" aria-label="Google Scholar" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg></a>
-          <a href="https://github.com/tsuki8" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg></a>
-          <a href="https://orcid.org/0009-0003-0000-3033" aria-label="ORCID" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg></a>
-          <a href="https://huggingface.co/tsuki8" aria-label="Hugging Face" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#hugging-face"/></svg></a>
+          <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" aria-label="Google Scholar" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg><span>Google Scholar</span></a>
+          <a href="https://github.com/tsuki8" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg><span>GitHub</span></a>
+          <a href="https://orcid.org/0009-0003-0000-3033" aria-label="ORCID" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg><span>ORCID</span></a>
+          <a href="https://huggingface.co/tsuki8" aria-label="Hugging Face" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#hugging-face"/></svg><span>Hugging Face</span></a>
         </div>
       </div>
-    </section>
+    </aside>
 
-    <section id="news">
-      <h2><svg class="icon" aria-hidden="true"><use href="#megaphone"/></svg>News</h2>
-      <ul class="news-list">
-        <li><time datetime="2026-12-01">Dec 1, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo</a> has been accepted to <strong>AAAI 2027</strong>!<span class="new-label">New</span></span></li>
-        <li><time datetime="2026-11-23">Nov 23, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a> is now on arXiv.</span></li>
-        <li><time datetime="2026-10-26">Oct 26, 2026</time><span>We released <a href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a> on arXiv.</span></li>
-      </ul>
-      <details>
-        <summary class="more-link">
-          <span class="expand">All news</span><span class="collapse">Show less</span>
-          <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
-        </summary>
+    <main id="main">
+      <section class="bio">
+        <h2>About Me</h2>
+        <p>I study at the <a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science</a>, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences. My advisor is Prof.&nbsp;<a href="http://www.mmrc.iss.ac.cn/~lzhi/" target="_blank" rel="noopener noreferrer">Lihong&nbsp;Zhi</a>.</p>
+        <p>My research combines <strong>formal mathematics</strong>, <strong>symbolic computation</strong>, and <strong>artificial intelligence</strong>. I build tools that use large language models and formal methods to automate and verify mathematical reasoning.</p>
+      </section>
+
+      <section id="news">
+        <h2><svg class="icon" aria-hidden="true"><use href="#megaphone"/></svg>News</h2>
         <ul class="news-list">
-          <li><time datetime="2026-08-18">Aug 18, 2026</time><span><a href="https://github.com/google-deepmind/superhuman/tree/main/imobench" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind updated IMO Bench</strong></a> to address the issues we identified in two geometry problems, <strong>PB-Basic-028</strong> and <strong>PB-Advanced-010</strong>, and thanked the MechGeo Research Team for reporting the formalization mistakes.</span></li>
-          <li><time datetime="2026-08-03">Aug 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a> is now on arXiv.</span></li>
-          <li><time datetime="2026-07-25">Jul 25, 2026</time><span>Our <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Wu–Ritt characteristic-set formalization</a> was presented at the <a href="https://program.floc26.org/Lean-2026-07-25" target="_blank" rel="noopener noreferrer">Lean Workshop</a>, affiliated with <strong>ITP 2026</strong> at FLoC.</span></li>
-          <li><time datetime="2026-07-22">Jul 22, 2026</time><span>Our papers on <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">formalizing the Wu–Ritt characteristic-set method</a> and <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">automated tactics for polynomial reasoning</a> were accepted at <a href="https://icms-conference.org/2026/icms-2026-full-program.html" target="_blank" rel="noopener noreferrer"><strong>ICMS 2026</strong></a> and presented in its Proof Assistants, CAS, and AI session.</span></li>
-          <li><time datetime="2026-07-06">Jul 6, 2026</time><span>Our extended abstract <a href="https://scml.risc.jku.at/pub_service/download/scml_3/3.pdf" target="_blank" rel="noopener noreferrer">Certified CAS-assisted Polynomial Reasoning in Lean 4</a> appeared in the proceedings of <a href="https://scml.risc.jku.at/conference-2026/program/SCML-program.pdf" target="_blank" rel="noopener noreferrer"><strong>SCML 2026</strong></a> and was presented at the conference.</span></li>
-          <li><time datetime="2026-04-16">Apr 16, 2026</time><span>Our work <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Formalizing Wu-Ritt Method in Lean 4</a> became available as a preprint.</span></li>
-          <li><time datetime="2026-04-15">Apr 15, 2026</time><span>We released <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a>.</span></li>
-          <li><time datetime="2026-02">Feb 2026</time><span>Our formalization of <a href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer">Gröbner Basis Theory in Lean</a> became available on arXiv.</span></li>
+          <li><time datetime="2026-12-01">Dec 1, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo</a> has been accepted to <strong>AAAI 2027</strong>!<span class="new-label">New</span></span></li>
+          <li><time datetime="2026-11-23">Nov 23, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a> is now on arXiv.</span></li>
+          <li><time datetime="2026-10-26">Oct 26, 2026</time><span>We released <a href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a> on arXiv.</span></li>
         </ul>
-      </details>
-    </section>
+        <details>
+          <summary class="more-link">
+            <span class="expand">All news</span><span class="collapse">Show less</span>
+            <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+          </summary>
+          <ul class="news-list">
+            <li><time datetime="2026-08-18">Aug 18, 2026</time><span><a href="https://github.com/google-deepmind/superhuman/tree/main/imobench" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind updated IMO Bench</strong></a> to address the issues we identified in two geometry problems, <strong>PB-Basic-028</strong> and <strong>PB-Advanced-010</strong>, and thanked the MechGeo Research Team for reporting the formalization mistakes.</span></li>
+            <li><time datetime="2026-08-03">Aug 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a> is now on arXiv.</span></li>
+            <li><time datetime="2026-07-25">Jul 25, 2026</time><span>Our <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Wu–Ritt characteristic-set formalization</a> was presented at the <a href="https://program.floc26.org/Lean-2026-07-25" target="_blank" rel="noopener noreferrer">Lean Workshop</a>, affiliated with <strong>ITP 2026</strong> at FLoC.</span></li>
+            <li><time datetime="2026-07-22">Jul 22, 2026</time><span>Our papers on <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">formalizing the Wu–Ritt characteristic-set method</a> and <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">automated tactics for polynomial reasoning</a> were accepted at <a href="https://icms-conference.org/2026/icms-2026-full-program.html" target="_blank" rel="noopener noreferrer"><strong>ICMS 2026</strong></a> and presented in its Proof Assistants, CAS, and AI session.</span></li>
+            <li><time datetime="2026-07-06">Jul 6, 2026</time><span>Our extended abstract <a href="https://scml.risc.jku.at/pub_service/download/scml_3/3.pdf" target="_blank" rel="noopener noreferrer">Certified CAS-assisted Polynomial Reasoning in Lean 4</a> appeared in the proceedings of <a href="https://scml.risc.jku.at/conference-2026/program/SCML-program.pdf" target="_blank" rel="noopener noreferrer"><strong>SCML 2026</strong></a> and was presented at the conference.</span></li>
+            <li><time datetime="2026-04-16">Apr 16, 2026</time><span>Our work <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Formalizing Wu-Ritt Method in Lean 4</a> became available as a preprint.</span></li>
+            <li><time datetime="2026-04-15">Apr 15, 2026</time><span>We released <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a>.</span></li>
+            <li><time datetime="2026-02">Feb 2026</time><span>Our formalization of <a href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer">Gröbner Basis Theory in Lean</a> became available on arXiv.</span></li>
+          </ul>
+        </details>
+      </section>
 
-    <section id="publications">
-      <h2><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Selected Publications</h2>
-      <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" target="_blank" rel="noopener noreferrer" class="more-link">Google Scholar <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+      <section id="publications">
+        <h2><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Selected Publications</h2>
+        <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" target="_blank" rel="noopener noreferrer" class="more-link">Google Scholar <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
 
-      <div class="publication-list">
-        <article class="publication">
-          <a class="paper-thumb" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer" aria-label="Open the LeanReviewBench paper PDF">
-            <img src="assets/papers/leanreviewbench.png" alt="LeanReviewBench Figure 1: benchmark construction from historical discovery and target binding to dependency extraction and review packaging" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a></h3>
-            <p class="pub-authors"><span>Ruichen Qiu<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
-            <p class="pub-venue">Preprint · 2026</p>
-            <p class="pub-description">A benchmark of 197 versioned inputs from 18 Lean projects for reviewing semantic alignment between informal mathematical claims and formal declarations with their dependency context.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
-              <a class="pub-button" href="https://github.com/MechMath/LeanReviewBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
+        <div class="publication-list">
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer" aria-label="Open the LeanReviewBench paper PDF">
+              <img src="assets/papers/leanreviewbench.png" alt="LeanReviewBench Figure 1: benchmark construction from historical discovery and target binding to dependency extraction and review packaging" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a></h3>
+              <p class="pub-authors"><span>Ruichen Qiu<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
+              <p class="pub-venue">Preprint · 2026</p>
+              <p class="pub-description">A benchmark of 197 versioned inputs from 18 Lean projects for reviewing semantic alignment between informal mathematical claims and formal declarations with their dependency context.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+                <a class="pub-button" href="https://github.com/MechMath/LeanReviewBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="publication">
-          <a class="paper-thumb" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer" aria-label="Open the MechAlign paper PDF">
-            <img src="assets/papers/mechalign.png" alt="MechAlign Figure 1: framework overview connecting the Selector, LeanTrace dependency extraction, and semantic alignment Reviewer" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a></h3>
-            <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Ruichen Qiu<sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
-            <p class="pub-venue">Preprint · 2026</p>
-            <p class="pub-description">A framework combining LeanTrace’s formal dependency extraction with LLM-based review to assess semantic alignment in mathematical formalization projects and localize discrepancies.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer" aria-label="Open the MechAlign paper PDF">
+              <img src="assets/papers/mechalign.png" alt="MechAlign Figure 1: framework overview connecting the Selector, LeanTrace dependency extraction, and semantic alignment Reviewer" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a></h3>
+              <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Ruichen Qiu<sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
+              <p class="pub-venue">Preprint · 2026</p>
+              <p class="pub-description">A framework combining LeanTrace’s formal dependency extraction with LLM-based review to assess semantic alignment in mathematical formalization projects and localize discrepancies.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="publication">
-          <a class="paper-thumb" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer" aria-label="Open the dimension-independent commutator bound paper PDF">
-            <img src="assets/papers/commutator.png" alt="Title and abstract excerpt from A Dimension-Independent Commutator Bound" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer">A Dimension-Independent Commutator Bound</a></h3>
-            <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Jiaqi Wang</span>, <span>Lihong Zhi</span></p>
-            <p class="pub-venue">Preprint · 2026</p>
-            <p class="pub-description">A dimension-independent operator-norm bound for commutator representations of trace-zero matrices, with the main results and essential inputs formalized in Lean 4.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://arxiv.org/abs/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
-              <a class="pub-button" href="https://github.com/WuProver/lean-commutator" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer" aria-label="Open the dimension-independent commutator bound paper PDF">
+              <img src="assets/papers/commutator.png" alt="Title and abstract excerpt from A Dimension-Independent Commutator Bound" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer">A Dimension-Independent Commutator Bound</a></h3>
+              <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Jiaqi Wang</span>, <span>Lihong Zhi</span></p>
+              <p class="pub-venue">Preprint · 2026</p>
+              <p class="pub-description">A dimension-independent operator-norm bound for commutator representations of trace-zero matrices, with the main results and essential inputs formalized in Lean 4.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+                <a class="pub-button" href="https://github.com/WuProver/lean-commutator" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="publication">
-          <a class="paper-thumb" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer" aria-label="Open the MechGeo paper PDF">
-            <img src="assets/papers/mechgeo.webp" alt="MechGeo Figure 1: framework overview of GeoFormalizer autoformalization and GeoProver geometric reasoning with Lean-checked algebraic computation" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a></h3>
-            <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junyu Guo<sup>*</sup></span>, <span>Tian Cui</span>, <span>Yuxuan Xiao</span>, <span>Lihong Zhi<sup>†</sup></span></p>
-            <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</p>
-            <p class="pub-description">A Mathlib-native agentic framework for faithful autoformalization, certified proof construction, and counterexample-guided diagnosis in Euclidean geometry.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
-              <a class="pub-button" href="https://github.com/MechMath/MechGeoBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer" aria-label="Open the MechGeo paper PDF">
+              <img src="assets/papers/mechgeo.webp" alt="MechGeo Figure 1: framework overview of GeoFormalizer autoformalization and GeoProver geometric reasoning with Lean-checked algebraic computation" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a></h3>
+              <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junyu Guo<sup>*</sup></span>, <span>Tian Cui</span>, <span>Yuxuan Xiao</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+              <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</p>
+              <p class="pub-description">A Mathlib-native agentic framework for faithful autoformalization, certified proof construction, and counterexample-guided diagnosis in Euclidean geometry.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+                <a class="pub-button" href="https://github.com/MechMath/MechGeoBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="publication">
-          <a class="paper-thumb" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the automated tactics proceedings PDF">
-            <img src="assets/papers/polynomial-tactics.webp" alt="Title and abstract excerpt from the automated polynomial tactics paper" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a></h3>
-            <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Junyu Guo</span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
-            <p class="pub-venue">ICMS 2026 · International Congress on Mathematical Software</p>
-            <p class="pub-description">Certificate-based tactics connecting external computer algebra systems with formal verification in Lean 4.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://icms-conference.org/2026/papers/index.html" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> Proceedings</a>
-              <a class="pub-button" href="https://github.com/WuProver/GroebnerTactic" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+          <article class="publication">
+            <a class="paper-thumb" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the automated tactics proceedings PDF">
+              <img src="assets/papers/polynomial-tactics.webp" alt="Title and abstract excerpt from the automated polynomial tactics paper" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a></h3>
+              <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Junyu Guo</span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+              <p class="pub-venue">ICMS 2026 · International Congress on Mathematical Software</p>
+              <p class="pub-description">Certificate-based tactics connecting external computer algebra systems with formal verification in Lean 4.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://icms-conference.org/2026/papers/index.html" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> Proceedings</a>
+                <a class="pub-button" href="https://github.com/WuProver/GroebnerTactic" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+              </div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="publication">
-          <a class="paper-thumb" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer" aria-label="Open the Gröbner basis paper PDF">
-            <img src="assets/papers/grobner-basis.webp" alt="Dependency graph of the Gröbner basis formalization" loading="lazy" decoding="async" />
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer">Formalizing Gröbner Basis Theory in Lean</a></h3>
-            <p class="pub-authors"><span>Junyu Guo<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
-            <p class="pub-venue">Preprint · 2026</p>
-            <p class="pub-description">A Mathlib formalization covering polynomial division, Buchberger’s criterion, and reduced Gröbner bases over infinitely many variables.</p>
-            <div class="pub-buttons">
-              <a class="pub-button" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
-              <a class="pub-button" href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
-              <a class="pub-button" href="https://github.com/WuProver/groebner_proj" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+          <article class="publication">
+            <a class="paper-thumb" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer" aria-label="Open the Gröbner basis paper PDF">
+              <img src="assets/papers/grobner-basis.webp" alt="Dependency graph of the Gröbner basis formalization" loading="lazy" decoding="async" />
+            </a>
+            <div>
+              <h3><a href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer">Formalizing Gröbner Basis Theory in Lean</a></h3>
+              <p class="pub-authors"><span>Junyu Guo<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+              <p class="pub-venue">Preprint · 2026</p>
+              <p class="pub-description">A Mathlib formalization covering polynomial division, Buchberger’s criterion, and reduced Gröbner bases over infinitely many variables.</p>
+              <div class="pub-buttons">
+                <a class="pub-button" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+                <a class="pub-button" href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+                <a class="pub-button" href="https://github.com/WuProver/groebner_proj" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
+              </div>
             </div>
-          </div>
-        </article>
-      </div>
-    </section>
+          </article>
+        </div>
+      </section>
 
-    <section id="education">
-      <h2><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Education</h2>
-      <div class="education-list">
-        <article class="education-item">
-          <div class="institution-mark"><img src="assets/amss-logo.png" alt="AMSS logo" /></div>
-          <div><h3><a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science, UCAS</a></h3><p>Ph.D. in Applied Mathematics<br />AI for Mathematics · Advised by Prof. Lihong Zhi</p></div>
-          <span class="education-date">2024–Present</span>
-        </article>
-        <article class="education-item">
-          <div class="institution-mark"><img src="assets/whu-logo.png" alt="Wuhan University logo" /></div>
-          <div><h3><a href="https://www.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a></h3><p>B.Sc. in Statistics</p></div>
-          <span class="education-date">2020–2024</span>
-        </article>
-      </div>
-    </section>
+      <section id="education">
+        <h2><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Education</h2>
+        <div class="education-list">
+          <article class="education-item">
+            <div class="institution-mark"><img src="assets/amss-logo.png" alt="AMSS logo" /></div>
+            <div><h3><a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science, UCAS</a></h3><p>Ph.D. in Applied Mathematics<br />AI for Mathematics · Advised by Prof. Lihong Zhi</p></div>
+            <span class="education-date">2024–Present</span>
+          </article>
+          <article class="education-item">
+            <div class="institution-mark"><img src="assets/whu-logo.png" alt="Wuhan University logo" /></div>
+            <div><h3><a href="https://www.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a></h3><p>B.Sc. in Statistics</p></div>
+            <span class="education-date">2020–2024</span>
+          </article>
+        </div>
+      </section>
 
-    <section id="experience">
-      <h2><svg class="icon" aria-hidden="true"><use href="#case"/></svg>Research Experience</h2>
-      <ul class="compact-list">
-        <li class="compact-item"><span class="compact-date">Apr 2024 – Feb 2025</span><div><h3>Algorithm Research Intern · <a href="https://www.stepfun.com/company" target="_blank" rel="noopener noreferrer">StepFun</a></h3><p>I built and trained neural networks and researched autoformalization and automated theorem proving.</p></div></li>
-        <li class="compact-item"><span class="compact-date">2022–2023</span><div><h3>Computer Vision Research</h3><p>Self-supervised learning, weakly supervised learning, and visual representation learning.</p></div></li>
-      </ul>
-    </section>
+      <section id="experience">
+        <h2><svg class="icon" aria-hidden="true"><use href="#case"/></svg>Research Experience</h2>
+        <ul class="compact-list">
+          <li class="compact-item"><span class="compact-date">Apr 2024 – Feb 2025</span><div><h3>Algorithm Research Intern · <a href="https://www.stepfun.com/company" target="_blank" rel="noopener noreferrer">StepFun</a></h3><p>I built and trained neural networks and researched autoformalization and automated theorem proving.</p></div></li>
+          <li class="compact-item"><span class="compact-date">2022–2023</span><div><h3>Computer Vision Research</h3><p>Self-supervised learning, weakly supervised learning, and visual representation learning.</p></div></li>
+        </ul>
+      </section>
 
-    <section id="honors">
-      <h2><svg class="icon" aria-hidden="true"><use href="#award"/></svg>Selected Honors</h2>
-      <ul class="compact-list">
-        <li class="compact-item"><span class="compact-date">2025</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
-        <li class="compact-item"><span class="compact-date">2024</span><div><h3>Outstanding Graduate</h3><p>Wuhan University</p></div></li>
-        <li class="compact-item"><span class="compact-date">2023</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
-      </ul>
-    </section>
+      <section id="honors">
+        <h2><svg class="icon" aria-hidden="true"><use href="#award"/></svg>Selected Honors</h2>
+        <ul class="compact-list">
+          <li class="compact-item"><span class="compact-date">2025</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
+          <li class="compact-item"><span class="compact-date">2024</span><div><h3>Outstanding Graduate</h3><p>Wuhan University</p></div></li>
+          <li class="compact-item"><span class="compact-date">2023</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
+        </ul>
+      </section>
 
-    <section id="github">
-      <h2><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg>GitHub Stats</h2>
-      <!-- Statistics cards generated with https://github.com/jstrieb/github-stats -->
-      <a class="more-link" href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer">@tsuki8 <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
-      <div class="github-stats" id="github-stats">
-        <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/overview.svg" alt="Overview of Hao Shen's GitHub activity" /></a>
-        <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/languages.svg" alt="Languages used in Hao Shen's GitHub activity" /></a>
-      </div>
-      <p id="github-stats-empty" aria-live="polite" hidden>GitHub statistics are currently unavailable. <a href="https://github.com/tsuki8/github_status/actions" target="_blank" rel="noopener noreferrer">Check the stats workflow ↗</a></p>
-    </section>
-
-  </main>
+      <section id="github">
+        <h2><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg>GitHub Stats</h2>
+        <!-- Statistics cards generated with https://github.com/jstrieb/github-stats -->
+        <a class="more-link" href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer">@tsuki8 <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+        <div class="github-stats" id="github-stats">
+          <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/overview.svg" alt="Overview of Hao Shen's GitHub activity" /></a>
+          <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/languages.svg" alt="Languages used in Hao Shen's GitHub activity" /></a>
+        </div>
+        <p id="github-stats-empty" aria-live="polite" hidden>GitHub statistics are currently unavailable. <a href="https://github.com/tsuki8/github_status/actions" target="_blank" rel="noopener noreferrer">Check the stats workflow ↗</a></p>
+      </section>
+    </main>
+  </div>
 
   <footer>
     <div class="container footer-inner">

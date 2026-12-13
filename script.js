@@ -1,18 +1,3 @@
-// A family of polar curves around the portrait.
-const curves = document.getElementById('curves');
-for (let i = 0; i <= 26; i++) {
-  const t = i / 13 - 1;
-  const points = [];
-  for (let step = 0; step < 360; step++) {
-    const a = step * Math.PI / 180;
-    const r = 175 + 21 * t + 28 * Math.cos(4 * a + 1.8 * t + 1);
-    points.push((r * Math.cos(a)).toFixed(1) + ',' + (r * Math.sin(a)).toFixed(1));
-  }
-  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-  path.setAttribute('d', 'M' + points.join(' ') + 'Z');
-  curves.append(path);
-}
-
 const themeToggle = document.getElementById('theme-toggle');
 function setTheme(dark) {
   const theme = dark ? 'dark' : 'light';
