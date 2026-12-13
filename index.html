@@ -4,1083 +4,312 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Hao Shen — Ph.D. student at AMSS, UCAS. Research in formal mathematics, automated theorem proving, and AI for mathematics." />
-  <meta name="theme-color" content="#f1efeb" />
+  <meta name="theme-color" content="#fdfbf8" />
   <title>Hao Shen</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-
-    :root {
-      --ink: #414a4a;
-      --heading: #344243;
-      --muted: #687170;
-      --link: #596f72;
-      --link-dark: #40595c;
-      --accent: #7f9397;
-      --teal: #87998c;
-      --coral: #a97970;
-      --line: #d8d4cf;
-      --line-strong: #c7c2bc;
-      --soft: #f2efeb;
-      --paper: #fff;
-      --shadow: rgba(63, 71, 71, 0.12);
-      --max-width: 1320px;
-    }
-
-    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: transparent;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 15px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    html { background: #f1efeb; }
-
-    .aurora-background {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      overflow: hidden;
-      pointer-events: none;
-      user-select: none;
-      background: linear-gradient(135deg, #eeece8, #e8edeb 34%, #ede9eb 68%, #f0ece6);
-      background-size: 220% 220%;
-      animation: page-palette-flow 34s ease-in-out infinite alternate;
-    }
-
-    .aurora-hue,
-    .aurora-fade,
-    .aurora-grain {
-      position: absolute;
-      inset: 0;
-    }
-
-    .aurora-hue { filter: saturate(0.84); }
-
-    .aurora-orb {
-      position: absolute;
-      opacity: 0.64;
-      mix-blend-mode: multiply;
-    }
-
-    .aurora-orb::before {
-      position: absolute;
-      inset: 0;
-      filter: blur(100px);
-      background-size: 280% 280%;
-      animation: aurora-morph 15s ease-in-out infinite alternate, aurora-palette-flow 28s ease-in-out infinite alternate;
-      content: '';
-    }
-
-    .aurora-orb-one {
-      top: -20%;
-      left: -20%;
-      width: 70vw;
-      height: 70vw;
-      animation: aurora-drift-one 35s ease-in-out infinite;
-    }
-
-    .aurora-orb-one::before {
-      background-image: linear-gradient(120deg, #91a8ad, #acb7c0, #b9adaf, #91a8ad);
-    }
-
-    .aurora-orb-two {
-      right: -10%;
-      bottom: -10%;
-      width: 60vw;
-      height: 60vw;
-      animation: aurora-drift-two 40s ease-in-out -5s infinite reverse;
-    }
-
-    .aurora-orb-two::before {
-      background-image: linear-gradient(135deg, #96aa9b, #b4b9a8, #c2b59f, #96aa9b);
-      animation-delay: -7s, -11s;
-    }
-
-    .aurora-orb-three {
-      top: 30%;
-      left: 30%;
-      width: 50vw;
-      height: 50vw;
-      opacity: 0.5;
-      animation: aurora-drift-three 45s ease-in-out -10s infinite;
-    }
-
-    .aurora-orb-three::before {
-      background-image: linear-gradient(145deg, #b59fa9, #c4a7a1, #cabba9, #b59fa9);
-      animation-delay: -4s, -18s;
-    }
-
-    .aurora-grain {
-      z-index: 2;
-      opacity: 0.028;
-      mix-blend-mode: darken;
-      background-image:
-        repeating-radial-gradient(circle at 17% 29%, rgba(20, 28, 35, 0.8) 0 0.35px, transparent 0.6px 3px),
-        repeating-radial-gradient(circle at 71% 63%, rgba(20, 28, 35, 0.55) 0 0.3px, transparent 0.55px 4px);
-      background-size: 5px 5px, 7px 7px;
-    }
-
-    .aurora-fade {
-      z-index: 1;
-      background: radial-gradient(circle at 58% 24%, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.03) 68%, rgba(255, 255, 255, 0) 100%);
-    }
-
-    @keyframes page-palette-flow {
-      0% { background-position: 0% 20%; }
-      50% { background-position: 60% 80%; }
-      100% { background-position: 100% 30%; }
-    }
-
-    @keyframes aurora-palette-flow {
-      0% { background-position: 0% 30%; }
-      50% { background-position: 55% 75%; }
-      100% { background-position: 100% 25%; }
-    }
-
-    @keyframes aurora-drift-one {
-      0%, 100% { transform: translate(10%, 10%) rotate(0deg) scale(1); }
-      33% { transform: translate(60%, 40%) rotate(45deg) scale(1.1); }
-      66% { transform: translate(30%, 70%) rotate(10deg) scale(0.9); }
-    }
-
-    @keyframes aurora-drift-two {
-      0%, 100% { transform: translate(-10%, -10%) rotate(0deg) scale(1); }
-      50% { transform: translate(-50%, 20%) rotate(-30deg) scale(1.2); }
-    }
-
-    @keyframes aurora-drift-three {
-      0%, 100% { transform: translate(0, 0) rotate(0deg); }
-      50% { transform: translate(40%, -40%) rotate(20deg); }
-    }
-
-    @keyframes aurora-morph {
-      0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
-      50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
-    }
-
-    .masthead,
-    .page-layout,
-    footer {
-      position: relative;
-      z-index: 1;
-    }
-
-    a { color: var(--link); text-decoration: none; }
-    a:hover { color: var(--link-dark); text-decoration: underline; }
-    img { display: block; max-width: 100%; }
-    button { color: inherit; font: inherit; }
-    ::selection { color: white; background: var(--link); }
-
-    .container { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
-
-    .skip-link {
-      position: fixed;
-      top: 8px;
-      left: 8px;
-      z-index: 999;
-      padding: 8px 12px;
-      color: white;
-      background: var(--heading);
-      transform: translateY(-160%);
-    }
-
-    .skip-link:focus { transform: none; }
-
-    /* Masthead */
-    .masthead {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(52, 66, 67, 0.93);
-      border-bottom: 1px solid rgba(224, 218, 209, 0.18);
-      box-shadow: 0 10px 34px rgba(52, 66, 67, 0.18);
-      backdrop-filter: blur(18px) saturate(0.9);
-    }
-
-    .masthead-inner {
-      display: flex;
-      min-height: 70px;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .site-title {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: #f4f0e9;
-      font-size: 1rem;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      text-decoration: none;
-    }
-
-    .site-title::before {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #c0aaa2, #aab8ac);
-      box-shadow: 0 0 0 4px rgba(239, 234, 226, 0.11);
-      content: '';
-    }
-
-    .site-title:hover { color: #fff; text-decoration: none; }
-
-    .site-nav { display: flex; align-items: center; gap: 6px; }
-
-    .site-nav a {
-      padding: 7px 11px;
-      color: #e1ddd6;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover, .site-nav a.active {
-      color: #fff;
-      background: rgba(192, 170, 162, 0.22);
-    }
-
-    .nav-toggle {
-      display: none;
-      width: 40px;
-      height: 40px;
-      padding: 0;
-      border: 0;
-      color: #f4f0e9;
-      background: transparent;
-      cursor: pointer;
-    }
-
-    .nav-toggle i { font-size: 1rem; }
-
-    /* Two-column academic layout */
-    .page-layout {
-      display: grid;
-      /* A 23.6% / 76.4% split, extended from the golden ratio. */
-      grid-template-columns: minmax(230px, 1fr) minmax(0, 3.236fr);
-      gap: clamp(56px, 5.5vw, 72px);
-      padding: 58px 0 82px;
-      align-items: start;
-    }
-
-    .author-profile {
-      position: sticky;
-      top: 112px;
-      align-self: start;
-      padding: 26px 24px 24px;
-      border: 1px solid rgba(127, 147, 151, 0.24);
-      border-radius: 20px;
-      background: linear-gradient(155deg, rgba(224, 229, 223, 0.84), rgba(231, 224, 220, 0.72));
-      box-shadow: 0 18px 46px rgba(63, 71, 71, 0.1);
-      backdrop-filter: blur(16px) saturate(0.9);
-    }
-
-    .author-photo {
-      width: 180px;
-      height: 180px;
-      overflow: hidden;
-      border-radius: 50%;
-      border: 5px solid rgba(255, 255, 255, 0.94);
-      background: var(--soft);
-      box-shadow: 0 15px 38px rgba(77, 91, 91, 0.16), 0 0 0 1px rgba(127, 147, 151, 0.16);
-    }
-
-    .author-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: 50% 30%;
-      transform: scale(1.55);
-      transform-origin: 50% 35%;
-    }
-
-    .author-name {
-      margin: 24px 0 4px;
-      color: var(--heading);
-      font-size: 1.18rem;
-      font-weight: 700;
-      line-height: 1.3;
-      border: 0;
-      padding: 0;
-    }
-
-    .author-tagline { margin: 0; color: var(--muted); font-size: 0.8rem; line-height: 1.55; }
-
-    .profile-heading {
-      margin: 25px 0 9px;
-      color: var(--heading);
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
-
-    .profile-list { margin: 0; padding: 0; list-style: none; }
-
-    .profile-list li {
-      display: grid;
-      grid-template-columns: 18px 1fr;
-      gap: 7px;
-      margin: 8px 0;
-      align-items: baseline;
-      color: #566161;
-      font-size: 0.74rem;
-      line-height: 1.45;
-    }
-
-    .profile-list i { color: var(--teal); text-align: center; }
-    .profile-list a { color: #566161; }
-    .profile-list a:hover { color: var(--link); }
-
-    .main-content {
-      position: relative;
-      min-width: 0;
-      padding: 34px 38px 6px;
-      overflow: hidden;
-      border: 1px solid rgba(199, 194, 188, 0.86);
-      border-radius: 20px;
-      background: rgba(251, 249, 245, 0.84);
-      box-shadow: 0 22px 64px var(--shadow);
-      backdrop-filter: blur(20px) saturate(0.94);
-    }
-
-    .main-content::before {
-      position: absolute;
-      inset: 0 0 auto;
-      height: 5px;
-      background: linear-gradient(90deg, var(--accent), var(--teal) 58%, #b89e8a);
-      background-size: 220% 100%;
-      animation: aurora-palette-flow 22s ease-in-out infinite alternate-reverse;
-      content: '';
-    }
-
-    .content-section {
-      padding: 0 0 54px;
-      scroll-margin-top: 92px;
-    }
-
-    .content-section + .content-section { padding-top: 5px; }
-
-    h1, h2, h3 { color: var(--heading); }
-
-    h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.9rem, 3.4vw, 2.55rem);
-      font-weight: 700;
-      letter-spacing: -0.035em;
-      line-height: 1.22;
-      background: linear-gradient(110deg, var(--heading) 18%, #657c7f 60%, #7f8f83);
-      background-size: 200% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      animation: aurora-palette-flow 18s ease-in-out infinite alternate;
-    }
-
-    h1::after {
-      display: block;
-      width: 52px;
-      height: 4px;
-      margin-top: 14px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--accent), var(--teal));
-      background-size: 200% 100%;
-      animation: aurora-palette-flow 18s ease-in-out infinite alternate-reverse;
-      content: '';
-    }
-
-    h2 {
-      margin: 0 0 24px;
-      padding-bottom: 9px;
-      border-bottom: 1px solid var(--line-strong);
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.35;
-    }
-
-    .content-section > h2 {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .content-section > h2::before {
-      width: 8px;
-      height: 19px;
-      flex: 0 0 auto;
-      border-radius: 999px;
-      background: linear-gradient(180deg, var(--accent), var(--coral));
-      box-shadow: 0 0 0 4px rgba(169, 121, 112, 0.08);
-      content: '';
-    }
-
-    .degree-line {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: 0.79rem;
-      font-weight: 500;
-      word-spacing: 2px;
-    }
-
-    .bio p { margin: 0 0 14px; }
-    .bio strong { color: var(--heading); font-weight: 600; }
-
-    .contact-note {
-      margin-top: 22px;
-      padding: 13px 16px;
-      border: 1px solid rgba(135, 153, 140, 0.24);
-      border-left: 4px solid var(--teal);
-      border-radius: 0 10px 10px 0;
-      background: linear-gradient(100deg, rgba(127, 147, 151, 0.11), rgba(135, 153, 140, 0.12));
-      font-size: 0.82rem;
-    }
-
-    .contact-note strong { color: var(--heading); }
-
-    /* News */
-    .news-list { margin: 0; padding: 0; list-style: none; }
-
-    .news-item {
-      display: grid;
-      grid-template-columns: 112px minmax(0, 1fr);
-      gap: 18px;
-      padding: 9px 0;
-      border-bottom: 1px dashed var(--line);
-      font-size: 0.8rem;
-    }
-
-    .news-item:last-child { border-bottom: 0; }
-    .news-date { color: var(--muted); font-weight: 500; white-space: nowrap; }
-    .news-item strong { color: var(--heading); font-weight: 600; }
-    .new-label {
-      margin-left: 7px;
-      padding: 2px 6px;
-      color: #80574f;
-      border-radius: 999px;
-      background: rgba(169, 121, 112, 0.16);
-      font-size: 0.58rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      vertical-align: 1px;
-    }
-
-    .earlier-news {
-      margin-top: 8px;
-      padding-top: 11px;
-      border-top: 1px solid var(--line);
-    }
-
-    .earlier-news summary {
-      display: inline-flex;
-      padding: 5px 9px;
-      align-items: center;
-      gap: 6px;
-      color: var(--link);
-      border: 1px solid rgba(89, 111, 114, 0.24);
-      border-radius: 999px;
-      background: rgba(127, 147, 151, 0.1);
-      font-size: 0.72rem;
-      font-weight: 600;
-      cursor: pointer;
-      list-style: none;
-    }
-
-    .earlier-news summary::-webkit-details-marker { display: none; }
-    .earlier-news summary::before { content: '+'; font-size: 0.82rem; line-height: 1; }
-    .earlier-news[open] summary::before { content: '\2212'; }
-    .earlier-news summary:hover { color: var(--link-dark); border-color: rgba(89, 111, 114, 0.42); background: rgba(135, 153, 140, 0.16); }
-    .earlier-news .news-list { margin-top: 7px; }
-
-    /* Education */
-    .education-list { display: grid; gap: 24px; }
-
-    .education-item {
-      display: grid;
-      grid-template-columns: 72px minmax(0, 1fr) auto;
-      gap: 20px;
-      align-items: center;
-    }
-
-    .institution-mark {
-      display: grid;
-      width: 66px;
-      height: 66px;
-      padding: 8px;
-      place-items: center;
-      border: 1px solid rgba(199, 194, 188, 0.92);
-      background: rgba(255, 255, 255, 0.88);
-      border-radius: 14px;
-      box-shadow: 0 7px 18px rgba(63, 71, 71, 0.08);
-    }
-
-    .institution-mark img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .education-item h3 { margin: 0; font-size: 0.92rem; font-weight: 600; line-height: 1.4; }
-    .education-item p { margin: 4px 0 0; color: var(--muted); font-size: 0.75rem; line-height: 1.5; }
-    .education-date { color: var(--muted); font-size: 0.7rem; white-space: nowrap; }
-
-    /* Publications */
-    .section-note { margin: -12px 0 25px; color: var(--muted); font-size: 0.76rem; }
-    .publication-list { display: grid; gap: 30px; }
-
-    .publication {
-      display: grid;
-      grid-template-columns: 170px minmax(0, 1fr);
-      gap: 23px;
-      padding: 16px;
-      align-items: start;
-      border: 1px solid rgba(127, 147, 151, 0.2);
-      border-radius: 16px;
-      background: rgba(172, 183, 192, 0.16);
-    }
-
-    .publication:nth-child(even) {
-      border-color: rgba(135, 153, 140, 0.22);
-      background: rgba(180, 185, 168, 0.16);
-    }
-
-    .paper-thumb {
-      position: relative;
-      display: block;
-      aspect-ratio: 720 / 474;
-      min-height: 0;
-      overflow: hidden;
-      border: 1px solid rgba(127, 147, 151, 0.22);
-      border-radius: 5px;
-      background: #fff;
-      box-shadow: 0 5px 16px rgba(63, 71, 71, 0.1);
-      transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
-      text-decoration: none;
-    }
-
-    .paper-thumb:hover {
-      border-color: rgba(89, 111, 114, 0.52);
-      box-shadow: 0 9px 22px rgba(63, 71, 71, 0.15);
-      transform: translateY(-1px);
-      text-decoration: none;
-    }
-
-    .paper-thumb:focus-visible {
-      outline: 2px solid var(--link);
-      outline-offset: 3px;
-    }
-
-    .paper-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .paper-thumb-overview img { object-fit: contain; }
-
-    .publication h3 { margin: 0 0 6px; font-size: 0.96rem; font-weight: 600; line-height: 1.42; }
-    .pub-authors { margin: 0; color: #566161; font-size: 0.74rem; line-height: 1.55; }
-    .pub-authors .me { color: var(--heading); font-weight: 700; }
-    .pub-venue { margin: 4px 0 0; color: var(--muted); font-size: 0.72rem; font-style: italic; }
-    .pub-description { margin: 8px 0 0; color: var(--muted); font-size: 0.72rem; line-height: 1.55; }
-    .pub-buttons { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
-
-    .pub-button {
-      display: inline-flex;
-      padding: 4px 9px;
-      align-items: center;
-      gap: 5px;
-      color: #526568;
-      border: 1px solid rgba(127, 147, 151, 0.25);
-      border-radius: 999px;
-      background: rgba(127, 147, 151, 0.09);
-      font-size: 0.64rem;
-      font-weight: 500;
-      text-decoration: none;
-    }
-
-    .pub-button:hover { color: var(--link-dark); border-color: rgba(89, 111, 114, 0.42); background: rgba(135, 153, 140, 0.16); text-decoration: none; }
-
-    /* Experience and awards */
-    .compact-list { margin: 0; padding: 0; list-style: none; }
-
-    .compact-item {
-      display: grid;
-      grid-template-columns: 120px minmax(0, 1fr);
-      gap: 20px;
-      padding: 13px 0;
-      border-bottom: 1px dashed var(--line);
-    }
-
-    .compact-date { color: var(--muted); font-size: 0.71rem; }
-    .compact-item h3 { margin: 0; font-size: 0.84rem; font-weight: 600; }
-    .compact-item p { margin: 3px 0 0; color: var(--muted); font-size: 0.73rem; }
-
-    /* GitHub statistics — compact two-card layout matching tsliang.top */
-    .github-stats-table {
-      width: 100%;
-      margin: 0;
-      border: 0;
-      border-spacing: 0;
-      border-collapse: separate;
-      table-layout: fixed;
-      background: transparent;
-    }
-
-    .github-stats-table[hidden] { display: none; }
-
-    .github-stats-table td {
-      width: 50%;
-      padding: 0.2rem 0;
-      box-sizing: border-box;
-      border: 0;
-      background: transparent;
-      text-align: center;
-      vertical-align: top;
-    }
-
-    .github-stats-table td:first-child { padding-right: 6px; }
-    .github-stats-table td:last-child { padding-left: 6px; }
-
-    .github-stats-table a { display: block; text-decoration: none; }
-
-    .github-stats-table img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      height: auto;
-      margin: 0 auto;
-      border-radius: 4px;
-    }
-
-    .github-stats-empty {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 0.72rem;
-    }
-
-    .github-stats-empty[hidden] { display: none; }
-
-    /* Footer */
-    footer {
-      padding: 26px 0;
-      border-top: 1px solid rgba(224, 218, 209, 0.16);
-      background: rgba(52, 66, 67, 0.94);
-      backdrop-filter: blur(14px);
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 24px;
-      color: #ddd8d0;
-      font-size: 0.65rem;
-    }
-
-    .footer-meta {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .visitor-counter {
-      color: #c9c4bc;
-      cursor: help;
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .visitor-counter[hidden] { display: none; }
-
-    @media (max-width: 880px) {
-      .page-layout { grid-template-columns: 210px minmax(0, 1fr); gap: 44px; }
-      .author-photo { width: 150px; height: 150px; }
-      .publication { grid-template-columns: 145px minmax(0, 1fr); }
-    }
-
-    @media (max-width: 700px) {
-      .site-nav {
-        position: fixed;
-        inset: 70px 14px auto;
-        display: none;
-        padding: 10px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        background: rgba(246, 244, 240, 0.97);
-        box-shadow: 0 14px 40px rgba(63, 71, 71, 0.15);
-      }
-      .site-nav.open { display: flex; }
-      .site-nav a { padding: 10px; color: #566161; }
-      .site-nav a:hover, .site-nav a.active { color: var(--heading); }
-      .nav-toggle { display: block; }
-      .page-layout { grid-template-columns: 1fr; padding-top: 40px; }
-      .author-profile { position: static; display: grid; grid-template-columns: 125px minmax(0, 1fr); gap: 0 24px; }
-      .author-photo { grid-row: 1 / span 5; width: 125px; height: 125px; }
-      .author-name { margin-top: 4px; }
-      .profile-heading { margin-top: 14px; }
-      .profile-list { display: flex; flex-wrap: wrap; column-gap: 13px; }
-      .profile-list li { display: inline-flex; gap: 5px; margin: 4px 0; }
-      .profile-list .long-item { display: none; }
-      .main-content { margin-top: 0; padding: 28px 24px 4px; }
-    }
-
-    @media (max-width: 520px) {
-      .container { width: min(var(--max-width), calc(100% - 30px)); }
-      .page-layout { gap: 46px; }
-      .author-profile { grid-template-columns: 100px minmax(0, 1fr); gap: 0 18px; }
-      .author-photo { width: 100px; height: 100px; }
-      .author-name { font-size: 1.05rem; }
-      .news-item { grid-template-columns: 1fr; gap: 1px; padding: 10px 0; }
-      .education-item { grid-template-columns: 55px minmax(0, 1fr); gap: 14px; }
-      .institution-mark { width: 52px; height: 52px; padding: 6px; border-radius: 11px; }
-      .education-date { grid-column: 2; }
-      .publication { grid-template-columns: 1fr; gap: 13px; }
-      .paper-thumb { min-height: 98px; }
-      .compact-item { grid-template-columns: 90px 1fr; gap: 13px; }
-      .footer-inner { flex-direction: column; gap: 4px; }
-      .footer-meta { flex-wrap: wrap; gap: 4px 12px; }
-      .main-content { padding: 24px 18px 2px; }
-      .aurora-orb-one { width: 105vw; height: 105vw; }
-      .aurora-orb-two { width: 95vw; height: 95vw; }
-      .aurora-orb-three { width: 85vw; height: 85vw; }
-      .github-stats-table,
-      .github-stats-table tbody,
-      .github-stats-table tr,
-      .github-stats-table td {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-      }
-      .github-stats-table td:first-child,
-      .github-stats-table td:last-child { padding: 10px 0; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .aurora-background,
-      .aurora-hue,
-      .aurora-orb,
-      .aurora-orb::before,
-      .main-content::before,
-      h1,
-      h1::after { animation: none; }
-      .aurora-orb { opacity: 0.32; }
-    }
-  </style>
+  <link rel="icon" href="assets/rosette.svg" type="image/svg+xml" />
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!--
-    Aurora background adapted from AuroraBackground.tsx by Alissa Tung in:
-    https://github.com/alissa-tung/derived-functor-llc
-    (src/web-app/app/components/AuroraBackground.tsx)
-
-    Reimplemented in framework-free HTML/CSS for Hao Shen's academic homepage.
-    The original repository currently contains no detected LICENSE file;
-    attribution is retained here at the site owner's request.
-  -->
-  <div class="aurora-background" aria-hidden="true">
-    <div class="aurora-hue">
-      <div class="aurora-orb aurora-orb-one"></div>
-      <div class="aurora-orb aurora-orb-two"></div>
-      <div class="aurora-orb aurora-orb-three"></div>
-    </div>
-    <div class="aurora-grain"></div>
-    <div class="aurora-fade"></div>
-  </div>
+  <!-- The previous homepage background was adapted from AuroraBackground.tsx by
+       Alissa Tung, https://github.com/alissa-tung/derived-functor-llc.
+       Attribution retained at the site owner's request. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.1A9 9 0 0 1 10.9 3a9.1 9.1 0 1 0 10 10.1Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5.5 18.5 18.5 5.5m-12 0h12v12"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="map-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 7.6 5.8a2.3 2.3 0 0 0 2.8 0L21 6"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5L1 9Zm4 2v5.5q7 5.5 14 0V11m3-1.5v7"/></symbol>
+    <symbol id="orcid" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/>
+      <g stroke="var(--paper)"><path d="M7.5 10.5V17m3.8-9H14c6.2 0 6.2 9 0 9h-2.7Z" stroke-width="1.6"/><circle cx="7.5" cy="7.4" r=".45" stroke-width="1.25"/></g>
+    </symbol>
+    <symbol id="github-mark" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .9A11.2 11.2 0 0 0 8.46 22.7c.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.32-3.77-1.32-.51-1.29-1.24-1.64-1.24-1.64-1.02-.69.08-.68.08-.68 1.12.08 1.72 1.15 1.72 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.54 0-1.22.44-2.23 1.15-3.01-.11-.29-.5-1.43.12-2.97 0 0 .94-.3 3.08 1.15a10.9 10.9 0 0 1 5.61 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.22 2.68.11 2.97.72.78 1.15 1.79 1.15 3.01 0 4.3-2.62 5.26-5.12 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z"/>
+    </symbol>
+    <symbol id="hugging-face" viewBox="0 0 24 24">
+      <g stroke-width="1.55">
+        <path d="M3.1 12a9 9 0 1 1 17.8 0M8 19a9 9 0 0 0 8 0"/>
+        <path d="m8 8.5.7.2m6.6 0 .7-.2" stroke-width="2.2"/>
+        <path fill="currentColor" d="M9 11.4q3 1 6 0-3 5.3-6 0Z"/>
+        <path id="hand" d="m1.4 17.3 3.5 3.2c2.7 2.2 6.4-.3 4.3-3.1l-2.7-3.3-.7.4.3 1.9-3.9-2.8-.8.9 1.7 2.1-1.3-.3Z"/>
+        <use href="#hand" transform="translate(24) scale(-1 1)"/>
+      </g>
+    </symbol>
+    <symbol id="megaphone" viewBox="0 0 24 24"><path d="M4 9h3.5C13 9 19 4 19 4v15s-6-4.5-11.5-4.5H4a2.75 2.75 0 1 1 0-5.5ZM5 15l1.5 5.3c.3 1.1 3.6 1 3.3-.5l-1.3-5M19 9a2.8 2.8 0 0 1 0 5.5M7.5 9v5.5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6.5-2.5-10-1.8v15c3.5-.7 7-.2 10 1.8 3-2 6.5-2.5 10-1.8v-15C18.5 3.5 15 4 12 6v15"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 13h8m-8 4h5"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-3-3 2-2a4.25 4.25 0 0 1 6 6l-4 4a4.3 4.3 0 0 1-5 .8m1 3.2-2 2a4.25 4.25 0 0 1-6-6l4-4a4.3 4.3 0 0 1 5-.8"/></symbol>
+    <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="6.5" width="20" height="14" rx="2.5"/><path d="M8 6V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M2 11q10 5 20 0M12 13v2"/></symbol>
+    <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="M7.5 14.5 6 22l6-3 6 3-1.5-7.5"/></symbol>
+  </svg>
 
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="masthead">
     <div class="container masthead-inner">
-      <a class="site-title" href="#about">Hao Shen</a>
+      <a class="site-title" href="#about"><img src="assets/rosette.svg" alt="" width="40" height="40" />Hao Shen</a>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About Me</a>
+        <a href="#about" aria-current="location">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
         <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
         <a href="#github">GitHub</a>
-        <a href="mailto:shenhao24@amss.ac.cn">Contact</a>
       </nav>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="icon theme-light" aria-hidden="true"><use href="#moon"/></svg>
+          <svg class="icon theme-dark" aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+        <button id="nav-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="container page-layout" id="main">
-    <aside class="author-profile" aria-label="Profile">
-      <div class="author-photo"><img src="WechatIMG166.jpg" alt="Portrait of Hao Shen" /></div>
-      <h2 class="author-name">Hao Shen</h2>
-      <p class="author-tagline">Formal mathematics,<br />machine intelligence.</p>
+  <main id="main" class="container">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Hao Shen</h1>
+        <p class="role">Ph.D. Student in Applied Mathematics</p>
+        <p class="location">
+          <a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">AMSS, UCAS</a>
+          <span><svg class="icon" aria-hidden="true"><use href="#map-pin"/></svg>Beijing, China</span>
+        </p>
+      </div>
+      <div class="portrait">
+        <svg class="geometry" aria-hidden="true" viewBox="-224 -224 448 448">
+          <g id="curves"></g>
+          <g class="orbits">
+            <circle r="176" stroke-dasharray="2 5"/>
+            <ellipse rx="250" ry="122" transform="rotate(-31)"/>
+            <ellipse rx="226" ry="132" transform="rotate(44)"/>
+          </g>
+          <g class="points">
+            <circle cx="-126" cy="-123" r="4"/>
+            <circle cx="154.2" cy="-163.8" r="5.2"/>
+            <circle cx="196" cy="-17.1" r="3"/>
+            <circle cx="127" cy="122" r="4"/>
+            <circle cx="-214.3" cy="128.8" r="5"/>
+          </g>
+        </svg>
+        <div class="photo">
+          <img src="WechatIMG166.jpg" alt="Hao Shen in graduation robes" width="1080" height="1620" fetchpriority="high" />
+        </div>
+      </div>
+      <div class="bio">
+        <p>I study at the <a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science</a>, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences. My advisor is Prof.&nbsp;<a href="http://www.mmrc.iss.ac.cn/~lzhi/" target="_blank" rel="noopener noreferrer">Lihong&nbsp;Zhi</a>.</p>
+        <p>My research combines <strong>formal mathematics</strong>, <strong>symbolic computation</strong>, and <strong>artificial intelligence</strong>. I build tools that use large language models and formal methods to automate and verify mathematical reasoning.</p>
+      </div>
+      <div class="contact">
+        <a class="email" href="mailto:shenhao24@amss.ac.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>shenhao24@amss.ac.cn</a>
+        <div class="profiles">
+          <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" aria-label="Google Scholar" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg></a>
+          <a href="https://github.com/tsuki8" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg></a>
+          <a href="https://orcid.org/0009-0003-0000-3033" aria-label="ORCID" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg></a>
+          <a href="https://huggingface.co/tsuki8" aria-label="Hugging Face" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#hugging-face"/></svg></a>
+        </div>
+      </div>
+    </section>
 
-      <p class="profile-heading">Find me</p>
-      <ul class="profile-list">
-        <li class="long-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Beijing, China</span></li>
-        <li class="long-item"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">AMSS, UCAS</a></li>
-        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:shenhao24@amss.ac.cn">Email</a></li>
-        <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><a href="https://scholar.google.com/citations?hl=zh-CN&amp;view_op=list_works&amp;gmla=AO4B3ju5EYSREvJ7df3M8syoG3_8dlMmVOWGZX09EZCkupEg-uXYw-L4dqmZOyMGViQVVtMWLZybehY5PH2uQqNosIo&amp;user=XospOfAAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
-        <li><i class="fa-brands fa-orcid" aria-hidden="true"></i><a href="https://orcid.org/0009-0003-0000-3033" target="_blank" rel="noopener noreferrer">ORCID</a></li>
-        <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><i class="fa-solid fa-face-smile" aria-hidden="true"></i><a href="https://huggingface.co/tsuki8" target="_blank" rel="noopener noreferrer">Hugging Face</a></li>
+    <section id="news">
+      <h2><svg class="icon" aria-hidden="true"><use href="#megaphone"/></svg>News</h2>
+      <ul class="news-list">
+        <li><time datetime="2026-12-01">Dec 1, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo</a> has been accepted to <strong>AAAI 2027</strong>!<span class="new-label">New</span></span></li>
+        <li><time datetime="2026-11-23">Nov 23, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a> is now on arXiv.</span></li>
+        <li><time datetime="2026-10-26">Oct 26, 2026</time><span>We released <a href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a> on arXiv.</span></li>
       </ul>
-    </aside>
-
-    <div class="main-content">
-      <section class="content-section bio" id="about">
-        <h1>Greetings! This is Hao Shen</h1>
-        <p class="degree-line">B.Sc. WHU (2020–2024) &nbsp;·&nbsp; Ph.D. UCAS (2024–Present)</p>
-
-        <p>I am a Ph.D. student in Applied Mathematics at the <a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science</a>, Chinese Academy of Sciences, and the University of Chinese Academy of Sciences. I am fortunate to be advised by Prof. <a href="http://www.mmrc.iss.ac.cn/~lzhi/" target="_blank" rel="noopener noreferrer">Lihong Zhi</a>.</p>
-
-        <p>After receiving my B.Sc. in Statistics from <a href="https://www.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a>, I began my doctoral studies at AMSS in 2024. I also worked as an algorithm research intern at <a href="https://www.stepfun.com/company" target="_blank" rel="noopener noreferrer">StepFun</a>, focusing on autoformalization and automated theorem proving.</p>
-
-        <p>My research lies at the intersection of <strong>formal mathematics, symbolic computation, and artificial intelligence</strong>. I develop automated tools, powered by formal methods and large language models, to make mathematical reasoning more scalable, reliable, and verifiable.</p>
-
-        <div class="contact-note"><strong>Please feel free to contact me via:</strong> <a href="mailto:shenhao24@amss.ac.cn">shenhao24@amss.ac.cn</a></div>
-      </section>
-
-      <section class="content-section" id="news">
-        <h2>What’s new</h2>
+      <details>
+        <summary class="more-link">
+          <span class="expand">All news</span><span class="collapse">Show less</span>
+          <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+        </summary>
         <ul class="news-list">
-          <li class="news-item"><time class="news-date" datetime="2026-12-01">[Dec. 1, 2026]</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo</a> has been accepted to <strong>AAAI 2027</strong>!<span class="new-label">NEW</span></span></li>
-          <li class="news-item"><time class="news-date" datetime="2026-11-23">[Nov. 23, 2026]</time><span><strong>New work:</strong> <a href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a> is now on arXiv.</span></li>
-          <li class="news-item"><time class="news-date" datetime="2026-10-26">[Oct. 26, 2026]</time><span><strong>New work:</strong> <a href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a> is now on arXiv.</span></li>
-          <li class="news-item"><time class="news-date">[Aug. 18, 2026]</time><span><a href="https://github.com/google-deepmind/superhuman/tree/main/imobench" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind updated IMO Bench</strong></a> to address the issues we identified in two geometry problems, <strong>PB-Basic-028</strong> and <strong>PB-Advanced-010</strong>, and thanked the MechGeo Research Team for reporting the formalization mistakes.</span></li>
-          <li class="news-item"><time class="news-date">[Aug. 3, 2026]</time><span><strong>New work:</strong> Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a> is now on arXiv.</span></li>
+          <li><time datetime="2026-08-18">Aug 18, 2026</time><span><a href="https://github.com/google-deepmind/superhuman/tree/main/imobench" target="_blank" rel="noopener noreferrer"><strong>Google DeepMind updated IMO Bench</strong></a> to address the issues we identified in two geometry problems, <strong>PB-Basic-028</strong> and <strong>PB-Advanced-010</strong>, and thanked the MechGeo Research Team for reporting the formalization mistakes.</span></li>
+          <li><time datetime="2026-08-03">Aug 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a> is now on arXiv.</span></li>
+          <li><time datetime="2026-07-25">Jul 25, 2026</time><span>Our <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Wu–Ritt characteristic-set formalization</a> was presented at the <a href="https://program.floc26.org/Lean-2026-07-25" target="_blank" rel="noopener noreferrer">Lean Workshop</a>, affiliated with <strong>ITP 2026</strong> at FLoC.</span></li>
+          <li><time datetime="2026-07-22">Jul 22, 2026</time><span>Our papers on <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">formalizing the Wu–Ritt characteristic-set method</a> and <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">automated tactics for polynomial reasoning</a> were accepted at <a href="https://icms-conference.org/2026/icms-2026-full-program.html" target="_blank" rel="noopener noreferrer"><strong>ICMS 2026</strong></a> and presented in its Proof Assistants, CAS, and AI session.</span></li>
+          <li><time datetime="2026-07-06">Jul 6, 2026</time><span>Our extended abstract <a href="https://scml.risc.jku.at/pub_service/download/scml_3/3.pdf" target="_blank" rel="noopener noreferrer">Certified CAS-assisted Polynomial Reasoning in Lean 4</a> appeared in the proceedings of <a href="https://scml.risc.jku.at/conference-2026/program/SCML-program.pdf" target="_blank" rel="noopener noreferrer"><strong>SCML 2026</strong></a> and was presented at the conference.</span></li>
+          <li><time datetime="2026-04-16">Apr 16, 2026</time><span>Our work <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Formalizing Wu-Ritt Method in Lean 4</a> became available as a preprint.</span></li>
+          <li><time datetime="2026-04-15">Apr 15, 2026</time><span>We released <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a>.</span></li>
+          <li><time datetime="2026-02">Feb 2026</time><span>Our formalization of <a href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer">Gröbner Basis Theory in Lean</a> became available on arXiv.</span></li>
         </ul>
-        <details class="earlier-news">
-          <summary>Earlier news</summary>
-          <ul class="news-list">
-            <li class="news-item"><time class="news-date">[Jul. 25, 2026]</time><span>Our <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Wu–Ritt characteristic-set formalization</a> was presented at the <a href="https://program.floc26.org/Lean-2026-07-25" target="_blank" rel="noopener noreferrer">Lean Workshop</a>, affiliated with <strong>ITP 2026</strong> at FLoC.</span></li>
-            <li class="news-item"><time class="news-date">[Jul. 22, 2026]</time><span>Our papers on <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">formalizing the Wu–Ritt characteristic-set method</a> and <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">automated tactics for polynomial reasoning</a> were accepted at <a href="https://icms-conference.org/2026/icms-2026-full-program.html" target="_blank" rel="noopener noreferrer"><strong>ICMS 2026</strong></a> and presented in its Proof Assistants, CAS, and AI session.</span></li>
-            <li class="news-item"><time class="news-date">[Jul. 6, 2026]</time><span>Our extended abstract <a href="https://scml.risc.jku.at/pub_service/download/scml_3/3.pdf" target="_blank" rel="noopener noreferrer">Certified CAS-assisted Polynomial Reasoning in Lean 4</a> appeared in the proceedings of <a href="https://scml.risc.jku.at/conference-2026/program/SCML-program.pdf" target="_blank" rel="noopener noreferrer"><strong>SCML 2026</strong></a> and was presented at the conference.</span></li>
-            <li class="news-item"><time class="news-date">[Apr. 16, 2026]</time><span>Our work <a href="https://arxiv.org/abs/2604.14912" target="_blank" rel="noopener noreferrer">Formalizing Wu-Ritt Method in Lean 4</a> became available as a preprint.</span></li>
-            <li class="news-item"><time class="news-date">[Apr. 15, 2026]</time><span>We released <a href="https://arxiv.org/abs/2604.13514" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a>.</span></li>
-            <li class="news-item"><time class="news-date">[Feb. 2026]</time><span>Our formalization of <a href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer">Gröbner Basis Theory in Lean</a> became available on arXiv.</span></li>
-          </ul>
-        </details>
-      </section>
+      </details>
+    </section>
 
-      <section class="content-section" id="education">
-        <h2>Education</h2>
-        <div class="education-list">
-          <article class="education-item">
-            <div class="institution-mark"><img src="assets/amss-logo.png" alt="AMSS logo" /></div>
-            <div><h3>Academy of Mathematics and Systems Science, UCAS</h3><p>Ph.D. in Applied Mathematics<br />Research: AI for Mathematics · Advisor: Prof. Lihong Zhi</p></div>
-            <span class="education-date">2024–Present</span>
-          </article>
-          <article class="education-item">
-            <div class="institution-mark"><img src="assets/whu-logo.png" alt="Wuhan University logo" /></div>
-            <div><h3>Wuhan University</h3><p>B.Sc. in Statistics</p></div>
-            <span class="education-date">2020–2024</span>
-          </article>
-        </div>
-      </section>
+    <section id="publications">
+      <h2><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Selected Publications</h2>
+      <a href="https://scholar.google.com/citations?user=XospOfAAAAAJ" target="_blank" rel="noopener noreferrer" class="more-link">Google Scholar <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
 
-      <section class="content-section" id="publications">
-        <h2>Featured Publications</h2>
-        <p class="section-note">My name is shown in bold. For the complete and current citation record, please see my <a href="https://scholar.google.com/citations?hl=zh-CN&amp;view_op=list_works&amp;gmla=AO4B3ju5EYSREvJ7df3M8syoG3_8dlMmVOWGZX09EZCkupEg-uXYw-L4dqmZOyMGViQVVtMWLZybehY5PH2uQqNosIo&amp;user=XospOfAAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
-
-        <div class="publication-list">
-          <article class="publication">
-            <a class="paper-thumb paper-thumb-overview" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer" aria-label="Open the LeanReviewBench paper PDF">
-              <img src="assets/papers/leanreviewbench.png" alt="LeanReviewBench Figure 1: benchmark construction from historical discovery and target binding to dependency extraction and review packaging" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</h3>
-              <p class="pub-authors">Ruichen Qiu<sup>*</sup>, <span class="me">Hao Shen</span><sup>*</sup>, Lihong Zhi, Xiao-Shan Gao</p>
-              <p class="pub-venue">Preprint, 2026.</p>
-              <p class="pub-description">A benchmark of 197 versioned inputs from 18 Lean projects for reviewing semantic alignment between informal mathematical claims and formal declarations with their dependency context.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a><a class="pub-button" href="https://github.com/MechMath/LeanReviewBench" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Benchmark</a></div>
+      <div class="publication-list">
+        <article class="publication">
+          <a class="paper-thumb" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer" aria-label="Open the LeanReviewBench paper PDF">
+            <img src="assets/papers/leanreviewbench.png" alt="LeanReviewBench Figure 1: benchmark construction from historical discovery and target binding to dependency extraction and review packaging" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer">LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects</a></h3>
+            <p class="pub-authors"><span>Ruichen Qiu<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
+            <p class="pub-venue">Preprint · 2026</p>
+            <p class="pub-description">A benchmark of 197 versioned inputs from 18 Lean projects for reviewing semantic alignment between informal mathematical claims and formal declarations with their dependency context.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://arxiv.org/pdf/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://arxiv.org/abs/2611.30361" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+              <a class="pub-button" href="https://github.com/MechMath/LeanReviewBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="publication">
-            <a class="paper-thumb paper-thumb-overview" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer" aria-label="Open the MechAlign paper PDF">
-              <img src="assets/papers/mechalign.png" alt="MechAlign Figure 1: framework overview connecting the Selector, LeanTrace dependency extraction, and semantic alignment Reviewer" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</h3>
-              <p class="pub-authors"><span class="me">Hao Shen</span><sup>*</sup>, Ruichen Qiu<sup>*</sup>, Lihong Zhi, Xiao-Shan Gao</p>
-              <p class="pub-venue">Preprint, 2026.</p>
-              <p class="pub-description">A framework combining LeanTrace’s formal dependency extraction with LLM-based review to assess semantic alignment in mathematical formalization projects and localize discrepancies.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a></div>
+        <article class="publication">
+          <a class="paper-thumb" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer" aria-label="Open the MechAlign paper PDF">
+            <img src="assets/papers/mechalign.png" alt="MechAlign Figure 1: framework overview connecting the Selector, LeanTrace dependency extraction, and semantic alignment Reviewer" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer">MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization</a></h3>
+            <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Ruichen Qiu<sup>*</sup></span>, <span>Lihong Zhi</span>, <span>Xiao-Shan Gao</span></p>
+            <p class="pub-venue">Preprint · 2026</p>
+            <p class="pub-description">A framework combining LeanTrace’s formal dependency extraction with LLM-based review to assess semantic alignment in mathematical formalization projects and localize discrepancies.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://arxiv.org/pdf/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://arxiv.org/abs/2610.35269" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="publication">
-            <a class="paper-thumb" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer" aria-label="Open the dimension-independent commutator bound paper PDF">
-              <img src="assets/papers/commutator.png" alt="Title and abstract excerpt from A Dimension-Independent Commutator Bound" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>A Dimension-Independent Commutator Bound</h3>
-              <p class="pub-authors"><span class="me">Hao Shen</span>, Jiaqi Wang, Lihong Zhi</p>
-              <p class="pub-venue">Preprint, 2026.</p>
-              <p class="pub-description">A dimension-independent operator-norm bound for commutator representations of trace-zero matrices, with the main results and essential inputs formalized in Lean 4.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://arxiv.org/abs/2609.09938" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a><a class="pub-button" href="https://github.com/WuProver/lean-commutator" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div>
+        <article class="publication">
+          <a class="paper-thumb" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer" aria-label="Open the dimension-independent commutator bound paper PDF">
+            <img src="assets/papers/commutator.png" alt="Title and abstract excerpt from A Dimension-Independent Commutator Bound" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer">A Dimension-Independent Commutator Bound</a></h3>
+            <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Jiaqi Wang</span>, <span>Lihong Zhi</span></p>
+            <p class="pub-venue">Preprint · 2026</p>
+            <p class="pub-description">A dimension-independent operator-norm bound for commutator representations of trace-zero matrices, with the main results and essential inputs formalized in Lean 4.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://arxiv.org/pdf/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://arxiv.org/abs/2609.09938" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+              <a class="pub-button" href="https://github.com/WuProver/lean-commutator" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="publication">
-            <a class="paper-thumb paper-thumb-overview" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer" aria-label="Open the MechGeo paper PDF">
-              <img src="assets/papers/mechgeo.webp" alt="MechGeo Figure 1: framework overview of GeoFormalizer autoformalization and GeoProver geometric reasoning with Lean-checked algebraic computation" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</h3>
-              <p class="pub-authors"><span class="me">Hao Shen</span><sup>*</sup>, Junyu Guo<sup>*</sup>, Tian Cui, Yuxuan Xiao, Lihong Zhi<sup>†</sup></p>
-              <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI 2027), accepted.</p>
-              <p class="pub-description">A Mathlib-native agentic framework for faithful autoformalization, certified proof construction, and counterexample-guided diagnosis in Euclidean geometry.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a><a class="pub-button" href="https://github.com/MechMath/MechGeoBench" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Benchmark</a></div>
+        <article class="publication">
+          <a class="paper-thumb" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer" aria-label="Open the MechGeo paper PDF">
+            <img src="assets/papers/mechgeo.webp" alt="MechGeo Figure 1: framework overview of GeoFormalizer autoformalization and GeoProver geometric reasoning with Lean-checked algebraic computation" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer">MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4</a></h3>
+            <p class="pub-authors"><span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junyu Guo<sup>*</sup></span>, <span>Tian Cui</span>, <span>Yuxuan Xiao</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+            <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</p>
+            <p class="pub-description">A Mathlib-native agentic framework for faithful autoformalization, certified proof construction, and counterexample-guided diagnosis in Euclidean geometry.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://arxiv.org/pdf/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://arxiv.org/abs/2608.02295" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+              <a class="pub-button" href="https://github.com/MechMath/MechGeoBench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Benchmark</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="publication">
-            <a class="paper-thumb" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the automated tactics proceedings PDF">
-              <img src="assets/papers/polynomial-tactics.webp" alt="Title and abstract excerpt from the automated polynomial tactics paper" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>Automated Tactics for Polynomial Reasoning in Lean 4</h3>
-              <p class="pub-authors"><span class="me">Hao Shen</span>, Junyu Guo, Junqi Liu, Lihong Zhi<sup>†</sup></p>
-              <p class="pub-venue">International Congress on Mathematical Software (ICMS 2026).</p>
-              <p class="pub-description">Certificate-based tactics connecting external computer algebra systems with formal verification in Lean 4.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://icms-conference.org/2026/papers/index.html" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Proceedings</a><a class="pub-button" href="https://github.com/WuProver/GroebnerTactic" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div>
+        <article class="publication">
+          <a class="paper-thumb" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the automated tactics proceedings PDF">
+            <img src="assets/papers/polynomial-tactics.webp" alt="Title and abstract excerpt from the automated polynomial tactics paper" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer">Automated Tactics for Polynomial Reasoning in Lean 4</a></h3>
+            <p class="pub-authors"><span><strong>Hao Shen</strong></span>, <span>Junyu Guo</span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+            <p class="pub-venue">ICMS 2026 · International Congress on Mathematical Software</p>
+            <p class="pub-description">Certificate-based tactics connecting external computer algebra systems with formal verification in Lean 4.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://icms-conference.org/2026/papers/paper07/main.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://icms-conference.org/2026/papers/index.html" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> Proceedings</a>
+              <a class="pub-button" href="https://github.com/WuProver/GroebnerTactic" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="publication">
-            <a class="paper-thumb" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer" aria-label="Open the Gröbner basis paper PDF">
-              <img src="assets/papers/grobner-basis.webp" alt="Dependency graph of the Gröbner basis formalization" loading="lazy" decoding="async" />
-            </a>
-            <div>
-              <h3>Formalizing Gröbner Basis Theory in Lean</h3>
-              <p class="pub-authors">Junyu Guo<sup>*</sup>, <span class="me">Hao Shen</span><sup>*</sup>, Junqi Liu, Lihong Zhi<sup>†</sup></p>
-              <p class="pub-venue">Preprint, 2026.</p>
-              <p class="pub-description">A Mathlib formalization covering polynomial division, Buchberger’s criterion, and reduced Gröbner bases over infinitely many variables.</p>
-              <div class="pub-buttons"><a class="pub-button" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a><a class="pub-button" href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-link" aria-hidden="true"></i> arXiv</a><a class="pub-button" href="https://github.com/WuProver/groebner_proj" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a></div>
+        <article class="publication">
+          <a class="paper-thumb" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer" aria-label="Open the Gröbner basis paper PDF">
+            <img src="assets/papers/grobner-basis.webp" alt="Dependency graph of the Gröbner basis formalization" loading="lazy" decoding="async" />
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer">Formalizing Gröbner Basis Theory in Lean</a></h3>
+            <p class="pub-authors"><span>Junyu Guo<sup>*</sup></span>, <span><strong>Hao Shen</strong><sup>*</sup></span>, <span>Junqi Liu</span>, <span>Lihong Zhi<sup>†</sup></span></p>
+            <p class="pub-venue">Preprint · 2026</p>
+            <p class="pub-description">A Mathlib formalization covering polynomial division, Buchberger’s criterion, and reduced Gröbner bases over infinitely many variables.</p>
+            <div class="pub-buttons">
+              <a class="pub-button" href="https://arxiv.org/pdf/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg> PDF</a>
+              <a class="pub-button" href="https://arxiv.org/abs/2602.12772" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#link"/></svg> arXiv</a>
+              <a class="pub-button" href="https://github.com/WuProver/groebner_proj" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg> Code</a>
             </div>
-          </article>
-        </div>
-      </section>
+          </div>
+        </article>
+      </div>
+    </section>
 
-      <section class="content-section" id="experience">
-        <h2>Research Experience</h2>
-        <ul class="compact-list">
-          <li class="compact-item"><span class="compact-date">Apr. 2024–<br />Feb. 2025</span><div><h3>Algorithm Research Intern · StepFun</h3><p>Building and training neural networks; research on autoformalization and automated theorem proving.</p></div></li>
-          <li class="compact-item"><span class="compact-date">2022–2023</span><div><h3>Computer Vision Research</h3><p>Self-supervised learning, weakly-supervised learning, and visual representation learning.</p></div></li>
-        </ul>
-      </section>
+    <section id="education">
+      <h2><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Education</h2>
+      <div class="education-list">
+        <article class="education-item">
+          <div class="institution-mark"><img src="assets/amss-logo.png" alt="AMSS logo" /></div>
+          <div><h3><a href="http://english.amss.cas.cn/" target="_blank" rel="noopener noreferrer">Academy of Mathematics and Systems Science, UCAS</a></h3><p>Ph.D. in Applied Mathematics<br />AI for Mathematics · Advised by Prof. Lihong Zhi</p></div>
+          <span class="education-date">2024–Present</span>
+        </article>
+        <article class="education-item">
+          <div class="institution-mark"><img src="assets/whu-logo.png" alt="Wuhan University logo" /></div>
+          <div><h3><a href="https://www.whu.edu.cn/" target="_blank" rel="noopener noreferrer">Wuhan University</a></h3><p>B.Sc. in Statistics</p></div>
+          <span class="education-date">2020–2024</span>
+        </article>
+      </div>
+    </section>
 
-      <section class="content-section" id="github">
-        <h2>GitHub Stats</h2>
-        <!-- Statistics cards generated with https://github.com/jstrieb/github-stats -->
-        <table class="github-stats-table" id="github-stats-table" aria-label="GitHub statistics" hidden>
-          <tbody>
-            <tr>
-              <td><a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/overview.svg" alt="Overview of Hao Shen's GitHub activity" loading="lazy" /></a></td>
-              <td><a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/languages.svg" alt="Languages used in Hao Shen's GitHub activity" loading="lazy" /></a></td>
-            </tr>
-          </tbody>
-        </table>
-        <p class="github-stats-empty" id="github-stats-empty" aria-live="polite" hidden>GitHub statistics are being generated. <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer">View my GitHub profile ↗</a> · <a href="https://github.com/tsuki8/github_status/actions" target="_blank" rel="noopener noreferrer">Run the stats workflow ↗</a></p>
-      </section>
+    <section id="experience">
+      <h2><svg class="icon" aria-hidden="true"><use href="#case"/></svg>Research Experience</h2>
+      <ul class="compact-list">
+        <li class="compact-item"><span class="compact-date">Apr 2024 – Feb 2025</span><div><h3>Algorithm Research Intern · <a href="https://www.stepfun.com/company" target="_blank" rel="noopener noreferrer">StepFun</a></h3><p>I built and trained neural networks and researched autoformalization and automated theorem proving.</p></div></li>
+        <li class="compact-item"><span class="compact-date">2022–2023</span><div><h3>Computer Vision Research</h3><p>Self-supervised learning, weakly supervised learning, and visual representation learning.</p></div></li>
+      </ul>
+    </section>
 
-      <section class="content-section" id="honors">
-        <h2>Selected Honors</h2>
-        <ul class="compact-list">
-          <li class="compact-item"><span class="compact-date">2025</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
-          <li class="compact-item"><span class="compact-date">2024</span><div><h3>Outstanding Graduate</h3><p>Wuhan University</p></div></li>
-          <li class="compact-item"><span class="compact-date">2023</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
-        </ul>
-      </section>
-    </div>
+    <section id="honors">
+      <h2><svg class="icon" aria-hidden="true"><use href="#award"/></svg>Selected Honors</h2>
+      <ul class="compact-list">
+        <li class="compact-item"><span class="compact-date">2025</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
+        <li class="compact-item"><span class="compact-date">2024</span><div><h3>Outstanding Graduate</h3><p>Wuhan University</p></div></li>
+        <li class="compact-item"><span class="compact-date">2023</span><div><h3>National Scholarship</h3><p>Ministry of Education, China</p></div></li>
+      </ul>
+    </section>
+
+    <section id="github">
+      <h2><svg class="icon" aria-hidden="true"><use href="#github-mark"/></svg>GitHub Stats</h2>
+      <!-- Statistics cards generated with https://github.com/jstrieb/github-stats -->
+      <a class="more-link" href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer">@tsuki8 <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+      <div class="github-stats" id="github-stats">
+        <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/overview.svg" alt="Overview of Hao Shen's GitHub activity" /></a>
+        <a href="https://github.com/tsuki8" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/tsuki8/github_status/generated/languages.svg" alt="Languages used in Hao Shen's GitHub activity" /></a>
+      </div>
+      <p id="github-stats-empty" aria-live="polite" hidden>GitHub statistics are currently unavailable. <a href="https://github.com/tsuki8/github_status/actions" target="_blank" rel="noopener noreferrer">Check the stats workflow ↗</a></p>
+    </section>
+
   </main>
 
   <footer>
     <div class="container footer-inner">
       <span>© 2026 Hao Shen</span>
-      <span class="footer-meta">
-        <span class="visitor-counter" id="visitor-counter" title="Approximate unique visitors since August 2026." aria-label="Approximate unique visitors since August 2026" hidden>Visitors · <span id="visitor-count"></span></span>
-        <span>Last updated: December 2026</span>
-      </span>
+      <span class="visitor-counter" id="visitor-counter" title="Approximate unique visitors since August 2026." aria-label="Approximate unique visitors since August 2026" hidden>Visitors · <span id="visitor-count"></span></span>
+      <span>Updated December 2026</span>
+      <a class="back" href="#about">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
     </div>
   </footer>
-
-  <script>
-    const visitorCounter = document.getElementById('visitor-counter');
-    const visitorCount = document.getElementById('visitor-count');
-
-    fetch('https://counterapi.com/api/shenhao.github.io/view/homepage', {
-      cache: 'no-store',
-      credentials: 'omit',
-      referrerPolicy: 'no-referrer'
-    }).then(response => {
-      if (!response.ok) throw new Error('Visitor counter unavailable');
-      return response.json();
-    }).then(data => {
-      const count = Number(data.count ?? data.value);
-      if (!Number.isFinite(count)) throw new Error('Invalid visitor count');
-      visitorCount.textContent = new Intl.NumberFormat('en-US').format(count);
-      visitorCounter.hidden = false;
-    }).catch(() => {
-      visitorCounter.hidden = true;
-    });
-
-    const githubStatsTable = document.getElementById('github-stats-table');
-    const githubStatsEmpty = document.getElementById('github-stats-empty');
-    const generatedImages = [...githubStatsTable.querySelectorAll('img')].map(image => image.src);
-
-    Promise.all(generatedImages.map(source => new Promise((resolve, reject) => {
-        const image = new Image();
-        image.onload = resolve;
-        image.onerror = reject;
-        image.src = source;
-      }))).then(() => {
-      githubStatsTable.hidden = false;
-    }).catch(() => {
-      githubStatsEmpty.hidden = false;
-    });
-
-    const navToggle = document.getElementById('nav-toggle');
-    const siteNav = document.getElementById('site-nav');
-    const navIcon = navToggle.querySelector('i');
-
-    navToggle.addEventListener('click', () => {
-      const open = siteNav.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(open));
-      navToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-      navIcon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-    });
-
-    siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      siteNav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navIcon.className = 'fa-solid fa-bars';
-    }));
-
-    const sections = [...document.querySelectorAll('.content-section[id]')];
-    const links = [...siteNav.querySelectorAll('a[href^="#"]')];
-
-    function updateActiveLink() {
-      const marker = window.scrollY + 130;
-      let current = sections[0].id;
-      sections.forEach(section => {
-        if (section.offsetTop <= marker) current = section.id;
-      });
-      links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${current}`));
-    }
-
-    updateActiveLink();
-    window.addEventListener('scroll', updateActiveLink, { passive: true });
-  </script>
 </body>
 </html>
